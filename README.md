@@ -27,7 +27,7 @@ The design was verified using:
 - Unknown reset condition.
 
 ### Results
-All 16 test conditions passed successfully in simulation.
+All 19 test conditions passed successfully in simulation.
 
 ### Conclusion
 The digital controller was successfully designed and verified using Verilog HDL. All tested conditions produced the expected outputs.
